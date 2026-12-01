@@ -1,37 +1,182 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🐎 94 EQUESTRIAN
+### Luxury Horse Riding Academy Website
 
-## Getting Started
+---
 
-First, run the development server:
+## ✨ About The Project
+
+94 EQUESTRIAN is a luxury equestrian website designed for a professional horse riding academy.
+
+The project focuses on creating an elegant digital experience that reflects the beauty, discipline, and sophistication of the equestrian world.
+
+The website features a cinematic visual style, dark forest-green backgrounds, champagne-gold details, and elegant typography.
+
+🐧➤ **Project Goal:**  
+Build a professional, responsive website that introduces an equestrian academy, showcases its horses and training experience, and allows visitors to submit inquiries through a contact form.
+
+---
+
+## 🛠️ Tech Stack
+
+- **Next.js** — React framework
+- **React** — User interface
+- **TypeScript** — Type safety
+- **CSS** — Custom styling and responsive layouts
+- **Google Fonts** — Website typography
+
+---
+
+## 🎨 Design & Visual Identity
+
+The design follows a luxury equestrian aesthetic.
+
+- Deep forest-green color palette.
+- Champagne-gold accents.
+- Elegant serif typography.
+- Cinematic horse photography.
+- Smooth hover effects.
+- Responsive navigation.
+- Clean and refined layouts.
+
+---
+
+## 🌟 Website Sections
+
+### 1. Home
+- Full-screen hero section.
+- Horse riding academy visual identity.
+- Booking call-to-action.
+
+### 2. About Us
+- Introduction to the academy.
+- Brand identity and philosophy.
+- Additional information about the academy.
+
+### 3. Training
+- Introduction to horse riding programs.
+- Focus on confidence, connection, and riding skills.
+
+### 4. Our Horses
+- Horse gallery.
+- Individual horse presentation cards.
+- Elegant image layouts.
+
+### 5. Contact Us
+- Full name field.
+- Email address field.
+- Phone number field.
+- Subject field.
+- Message field.
+- Interactive demo submission with a success message.
+
+🐧➤ **Important:**  
+The contact form currently works as a front-end demonstration. It does not send or store submitted information.
+
+---
+
+## 📱 Responsive Design
+
+The website is designed to adapt to different screen sizes:
+
+- Desktop computers.
+- Laptops.
+- Tablets.
+- Mobile phones.
+
+The navigation bar, content sections, and contact form are adjusted for smaller screens.
+
+---
+
+## 📂 Project Structure
+
+```text
+94-equestrian/
+│
+├── app/
+│   ├── globals.css
+│   ├── layout.tsx
+│   └── page.tsx
+│
+├── components/
+│   └── Navbar.tsx
+│
+├── public/
+│   └── Website Images & Assets
+│
+├── package.json
+├── package-lock.json
+├── tsconfig.json
+└── README.md
+```
+
+---
+
+## ⚙️ Prerequisites
+
+Before running the project, make sure you have:
+
+- Node.js
+- npm
+- Git
+
+---
+
+## 🚀 Getting Started
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+### 2. Navigate to the Project
+
+```bash
+cd 94-equestrian
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Run the Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 5. Open the Website
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Visit:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```text
+http://localhost:3000
+```
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 🏗️ Production Build
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+To create a production build:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm run build
+```
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📌 Project Status
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# 94-equestrian
+**Status:** Development / Demo
+
+The website is being prepared as a professional portfolio project and a demonstration of website design and development capabilities.
+
+---
+
+## 👩🏻‍💻 Developer
+
+**Mudhi BaniHammad**
+
+—--- Mudhi BaniHammad 🦢🤍 ---—
