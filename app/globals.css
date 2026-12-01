@@ -1,0 +1,1671 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500;600&display=swap');
+:root {
+  --gold: #c9a66e;
+  --dark: #090e0b;
+  --cream: #f5f0e6;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--dark);
+  color: var(--cream);
+  font-family: 'Montserrat', sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* NAVIGATION */
+
+.website {
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  background: var(--dark);
+}
+
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 105px;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 10;
+
+  background: linear-gradient(
+    180deg,
+    rgba(5, 9, 7, 0.72),
+    rgba(5, 9, 7, 0)
+  );
+
+  border-bottom: 1px solid rgba(201, 166, 110, 0.15);
+}
+
+/* LOGO */
+
+.nav-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: var(--gold);
+}
+
+.nav-logo span {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 42px;
+  line-height: 35px;
+  color: #f3d39b;
+
+  text-shadow:
+    0 0 5px rgba(255, 220, 160, 0.9),
+    0 0 12px rgba(201, 166, 110, 0.8),
+    0 0 25px rgba(201, 166, 110, 0.5);
+
+  animation: logoGlow 3s ease-in-out infinite;
+}
+
+.nav-logo small {
+  font-size: 9px;
+  letter-spacing: 3px;
+  margin-top: 7px;
+  color: #e8c58d;
+
+  text-shadow:
+    0 0 6px rgba(201, 166, 110, 0.9),
+    0 0 14px rgba(201, 166, 110, 0.5);
+}
+
+@keyframes logoGlow {
+  0%, 100% {
+    text-shadow:
+      0 0 5px rgba(255, 220, 160, 0.7),
+      0 0 12px rgba(201, 166, 110, 0.6);
+  }
+
+  50% {
+    text-shadow:
+      0 0 10px rgba(255, 230, 180, 1),
+      0 0 22px rgba(201, 166, 110, 0.9),
+      0 0 35px rgba(201, 166, 110, 0.6);
+  }
+}
+
+/* LINKS */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 38px;
+}
+
+.nav-links a {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 1.8px;
+  color: #f2eadb;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: var(--gold);
+}
+
+/* CONTACT BUTTON */
+
+.nav-contact {
+  padding: 14px 23px;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  transition: all 0.35s ease;
+}
+
+.nav-contact span {
+  margin-left: 10px;
+}
+
+.nav-contact:hover {
+  background: var(--gold);
+  color: var(--dark);
+}
+
+/* FULL IMAGE */
+
+.hero {
+  width: 100%;
+  position: relative;
+  background: #090e0b;
+}
+
+.hero-image {
+  width: 100%;
+  position: relative;
+  line-height: 0;
+}
+
+.hero-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* CLICKABLE BOOKING AREA */
+
+.image-booking-link {
+  position: absolute;
+  left: 66.7%;
+  top: 67.4%;
+  width: 23.5%;
+  height: 7%;
+  border-radius: 50px;
+  cursor: pointer;
+  z-index: 2;
+  display: block;
+
+  animation: goldenGlow 2.5s ease-in-out infinite;
+
+  transition: all 0.4s ease;
+}
+
+.image-booking-link:hover {
+  box-shadow:
+    0 0 12px rgba(255, 211, 137, 0.9),
+    0 0 30px rgba(255, 190, 90, 0.7),
+    0 0 55px rgba(255, 190, 90, 0.4);
+}
+
+@keyframes goldenGlow {
+  0%, 100% {
+    box-shadow: 0 0 0 rgba(255, 200, 120, 0);
+  }
+
+  50% {
+    box-shadow:
+      0 0 12px rgba(255, 200, 120, 0.45),
+      0 0 25px rgba(255, 190, 90, 0.25);
+  }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .navbar {
+    height: 85px;
+    padding: 0 4%;
+  }
+
+  .nav-links {
+    gap: 17px;
+  }
+
+  .nav-links a {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .nav-contact {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    height: 75px;
+    padding: 0 6%;
+  }
+
+  .nav-logo span {
+    font-size: 34px;
+  }
+
+  .nav-logo small {
+    font-size: 8px;
+  }
+
+  .nav-links {
+    gap: 12px;
+  }
+
+  .nav-links a {
+    font-size: 7px;
+    letter-spacing: 0.5px;
+  }
+}
+
+@media (max-width: 380px) {
+  .nav-links {
+    gap: 8px;
+  }
+
+  .nav-links a {
+    font-size: 6px;
+  }
+}
+
+
+/*____________________________/*
+      About 
+/*____________________________/*
+
+/* ABOUT SECTION */
+
+.about-section {
+  position: relative;
+  min-height: 680px;
+  padding: 120px 10%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+  isolation: isolate;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(10, 17, 11, 0.96) 0%,
+      rgba(20, 29, 18, 0.88) 48%,
+      rgba(12, 19, 12, 0.96) 100%
+    ),
+    radial-gradient(
+      ellipse at 72% 45%,
+      #46513a 0%,
+      #263322 35%,
+      #111a12 75%
+    );
+
+  border-top: 1px solid rgba(201, 166, 110, 0.18);
+}
+  
+
+.about-content {
+  position: relative;
+  z-index: 2;
+  max-width: 620px;
+}
+
+.section-label {
+  display: inline-block;
+  margin-bottom: 28px;
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 5px;
+}
+
+.about-content h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(42px, 5vw, 68px);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: 2px;
+  color: var(--cream);
+}
+
+.about-content h2 span {
+  color: var(--gold);
+  text-shadow: 0 0 18px rgba(201, 166, 110, 0.25);
+}
+
+.about-content p {
+  max-width: 520px;
+  margin-top: 28px;
+  color: rgba(245, 240, 230, 0.7);
+  font-size: 13px;
+  line-height: 2.2;
+  font-weight: 300;
+}
+
+.about-button {
+  display: inline-block;
+  margin-top: 35px;
+  padding: 15px 27px;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 2px;
+  transition: all 0.4s ease;
+}
+
+.about-button span {
+  margin-left: 15px;
+}
+
+.about-button:hover {
+  background: var(--gold);
+  color: var(--dark);
+  box-shadow: 0 0 25px rgba(201, 166, 110, 0.3);
+}
+
+/* DECORATIVE BRAND MARK */
+
+.about-decoration {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 420px;
+  height: 420px;
+  border: 1px solid rgba(201, 166, 110, 0.3);
+  border-radius: 50%;
+  box-shadow:
+    0 0 40px rgba(201, 166, 110, 0.08),
+    inset 0 0 40px rgba(201, 166, 110, 0.05);
+}
+
+.about-decoration::before {
+  content: "";
+  position: absolute;
+  inset: 14px;
+  border: 1px solid rgba(201, 166, 110, 0.18);
+  border-radius: 50%;
+}
+
+.about-decoration span {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 115px;
+  line-height: 1;
+  color: rgba(201, 166, 110, 0.85);
+  text-shadow: 0 0 25px rgba(201, 166, 110, 0.3);
+}
+
+.about-decoration small {
+  margin-top: 10px;
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 5px;
+}
+
+/* ABOUT RESPONSIVE */
+
+@media (max-width: 800px) {
+  .about-section {
+    padding: 90px 7%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 65px;
+  }
+
+  .about-decoration {
+   width: 300px;
+  height: 300px;
+    align-self: center;
+  }
+
+  .about-decoration span {
+    font-size: 85px;
+  }
+}
+
+/*________________________/*
+      logo94
+/*________________________/*
+/* LUXURY EQUESTRIAN LOGO */
+
+.about-decoration span {
+  display: block;
+  font-family: 'Bodoni Moda', serif;
+  font-size: 112px;
+  font-weight: 400;
+  line-height: 0.95;
+  letter-spacing: -5px;
+  color: #d7b77e;
+
+  text-shadow: 0 2px 12px rgba(201, 166, 110, 0.15);
+}
+
+.about-decoration small {
+  display: block;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 19px;
+  font-weight: 500;
+  letter-spacing: 8px;
+  text-transform: uppercase;
+  color: #d7b77e;
+  margin-top: 12px;
+  margin-left: 8px;
+  white-space: nowrap;
+}
+
+/* LUXURY OLIVE BACKGROUND */
+
+
+
+/* DEEP OLIVE LUXURY ATMOSPHERE */
+
+.about-section {
+  background:
+    radial-gradient(
+      ellipse at 75% 45%,
+      rgba(31, 53, 34, 0.22),
+      transparent 55%
+    ),
+    linear-gradient(
+      120deg,
+      #10180f 0%,
+      #172219 45%,
+      #0b120d 100%
+    );
+}
+
+.about-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+
+  background:
+  radial-gradient(
+    ellipse at 20% 75%,
+    rgba(38, 61, 39, 0.13),
+    transparent 48%
+  ),
+  radial-gradient(
+    ellipse at 75% 25%,
+    rgba(44, 64, 43, 0.10),
+    transparent 42%
+  );
+
+  filter: blur(35px);
+  opacity: 0.65;
+}
+
+.about-section::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(5, 9, 4, 0.22),
+      transparent 45%,
+      rgba(5, 9, 4, 0.28)
+    ),
+    radial-gradient(
+      ellipse at center,
+      transparent 30%,
+      rgba(3, 6, 2, 0.38) 100%
+    );
+}
+
+
+
+.about-content,
+.about-decoration {
+  position: relative;
+  z-index: 2;
+}
+
+
+
+/* =================================
+   94 EQUESTRIAN - LUXURY ABOUT
+================================= */
+
+.about-section {
+  position: relative;
+  min-height: 760px;
+  padding: 120px 5.5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  overflow: hidden;
+  isolation: isolate;
+
+  background:
+    radial-gradient(
+      ellipse at 8% 35%,
+      rgba(37, 48, 34, 0.25),
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 92% 48%,
+      rgba(35, 47, 30, 0.28),
+      transparent 42%
+    ),
+    linear-gradient(
+      110deg,
+      #080d09 0%,
+      #0d150e 48%,
+      #080d09 100%
+    );
+
+  border-top: 1px solid rgba(201, 166, 110, 0.35);
+}
+
+/* Dark cinematic smoke */
+
+.about-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+
+  background:
+    radial-gradient(
+      ellipse at 18% 25%,
+      rgba(57, 67, 48, 0.15),
+      transparent 35%
+    ),
+    radial-gradient(
+      ellipse at 42% 65%,
+      rgba(36, 48, 35, 0.18),
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 85% 35%,
+      rgba(57, 67, 43, 0.12),
+      transparent 38%
+    );
+
+  filter: blur(35px);
+  opacity: 0.7;
+}
+
+/* Dark vignette */
+
+.about-section::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+
+  background:
+    radial-gradient(
+      ellipse at center,
+      transparent 25%,
+      rgba(0, 0, 0, 0.48) 100%
+    );
+}
+
+/* Left text */
+
+.about-content {
+  position: relative;
+  z-index: 2;
+  max-width: 650px;
+}
+
+.section-label {
+  display: inline-block;
+  margin-bottom: 32px;
+
+  color: #d6b477;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 8px;
+  text-transform: uppercase;
+}
+
+.about-content h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(48px, 5.2vw, 82px);
+  font-weight: 500;
+  line-height: 1.02;
+  letter-spacing: 1px;
+  color: #eee9df;
+  text-transform: uppercase;
+}
+
+.about-content h2 span {
+  color: #d8ad69;
+  font-style: italic;
+  text-shadow: none;
+}
+
+.about-content p {
+  max-width: 650px;
+  margin-top: 32px;
+
+  color: #d5d0c5;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  line-height: 1.65;
+  font-weight: 400;
+}
+
+/* Discover button */
+
+.about-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 25px;
+
+  margin-top: 38px;
+  padding: 17px 28px;
+
+  border: 1px solid #cba565;
+  color: #e5c184;
+
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 2px;
+
+  background: transparent;
+  transition: all 0.35s ease;
+}
+
+.about-button:hover {
+  background: rgba(201, 166, 110, 0.12);
+  box-shadow: 0 0 20px rgba(201, 166, 110, 0.15);
+}
+
+/* Right emblem */
+
+.about-decoration {
+  position: relative;
+  z-index: 2;
+
+  width: 430px;
+  height: 430px;
+  flex-shrink: 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid rgba(207, 165, 96, 0.65);
+  border-radius: 50%;
+
+  box-shadow:
+    0 0 0 9px rgba(201, 166, 110, 0.04),
+    inset 0 0 35px rgba(201, 166, 110, 0.04);
+}
+
+.about-decoration::before {
+  content: "";
+  position: absolute;
+  inset: 10px;
+
+  border: 1px solid rgba(207, 165, 96, 0.55);
+  border-radius: 50%;
+}
+
+.about-horse-logo {
+  width: 205px;
+  height: 185px;
+  object-fit: contain;
+  margin-bottom: -5px;
+
+  filter: drop-shadow(0 0 8px rgba(201, 166, 110, 0.22));
+}
+
+.about-decoration span {
+  font-family: 'Bodoni Moda', serif;
+  font-size: 112px;
+  line-height: 0.9;
+  color: #d6ad70;
+}
+
+.about-decoration small {
+  margin-top: 15px;
+
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px;
+  letter-spacing: 9px;
+  color: #d6ad70;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .about-section {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 90px 7%;
+  }
+
+  .about-decoration {
+    width: 320px;
+    height: 320px;
+    align-self: center;
+  }
+
+  .about-decoration span {
+    font-size: 85px;
+  }
+
+  .about-horse-logo {
+    width: 150px;
+    height: 135px;
+  }
+}
+
+
+/* LUXURY GOLDEN CURVES */
+
+.about-gold-curves {
+  position: absolute;
+  width: 850px;
+  height: 260px;
+  right: -180px;
+  bottom: -135px;
+  z-index: 1;
+  pointer-events: none;
+  transform: rotate(-9deg);
+}
+
+.about-gold-curves::before,
+.about-gold-curves::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border: 1px solid rgba(207, 165, 96, 0.65);
+  border-radius: 50%;
+  transform: rotate(-7deg);
+}
+
+.about-gold-curves::after {
+  width: 105%;
+  height: 115%;
+  top: -25px;
+  left: -20px;
+  border-color: rgba(207, 165, 96, 0.28);
+}
+
+
+/* ===== LUXURY 94 EQUESTRIAN NAVBAR ===== */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+
+  width: 100%;
+  min-height: 104px;
+  padding: 0 6.5%;
+
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+
+  background: linear-gradient(
+    180deg,
+    rgba(9, 6, 3, 0.94) 0%,
+    rgba(5, 13, 7, 0.82) 70%,
+    rgba(5, 13, 7, 0.58) 100%
+  );
+
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+
+  border-bottom: 1px solid rgba(205, 174, 119, 0.55);
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* LOGO */
+
+.nav-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-self: start;
+  text-decoration: none;
+  color: #d9b77e;
+  line-height: 1;
+}
+
+.nav-logo span {
+  font-family: 'Bodoni Moda', serif;
+  font-size: 47px;
+  font-weight: 400;
+  letter-spacing: 3px;
+  text-shadow: 0 0 18px rgba(217, 183, 126, 0.16);
+}
+
+.nav-logo small {
+  margin-top: 4px;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 12px;
+  letter-spacing: 6px;
+  color: #d8c6a5;
+}
+
+/* LINKS */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 43px;
+}
+
+.nav-links a {
+  position: relative;
+  padding: 12px 0;
+  color: #e8e2d6;
+  text-decoration: none;
+
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 17px;
+  font-weight: 500;
+  letter-spacing: 2px;
+
+  transition: color 0.4s ease;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 3px;
+  width: 0;
+  height: 1px;
+  background: #d9b77e;
+  transform: translateX(-50%);
+  transition: width 0.4s ease;
+}
+
+.nav-links a:hover {
+  color: #d9b77e;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* CONTACT */
+
+.nav-contact {
+  justify-self: end;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+
+  min-width: 175px;
+  padding: 15px 22px;
+
+  border: 1px solid rgba(217, 183, 126, 0.65);
+  background: rgba(217, 183, 126, 0.035);
+
+  color: #e4c797;
+  text-decoration: none;
+
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 16px;
+  letter-spacing: 2px;
+
+  transition: all 0.4s ease;
+}
+
+.nav-contact span {
+  font-size: 19px;
+  transition: transform 0.4s ease;
+}
+
+.nav-contact:hover {
+  background: rgba(217, 183, 126, 0.12);
+  border-color: #e4c797;
+  box-shadow: 0 0 22px rgba(217, 183, 126, 0.13);
+}
+
+.nav-contact:hover span {
+  transform: translate(3px, -3px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1050px) {
+  .navbar {
+    padding: 18px 4%;
+    grid-template-columns: auto 1fr auto;
+    gap: 20px;
+  }
+
+  .nav-links {
+    gap: 20px;
+  }
+
+  .nav-links a {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 750px) {
+  .navbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 18px;
+    padding: 18px 5%;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .nav-contact {
+    min-width: auto;
+    padding: 12px 15px;
+  }
+}
+
+
+/* ===== ABOUT DETAILS SECTION ===== */
+
+.about-details {
+  position: relative;
+  min-height: 650px;
+  padding: 140px 8%;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  isolation: isolate;
+
+  background:
+    radial-gradient(
+      ellipse at 85% 45%,
+      rgba(45, 61, 39, 0.35),
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at 10% 80%,
+      rgba(35, 48, 32, 0.3),
+      transparent 40%
+    ),
+    linear-gradient(
+      115deg,
+      #080d09 0%,
+      #101a11 50%,
+      #080d09 100%
+    );
+
+  border-top: 1px solid rgba(201, 166, 110, 0.35);
+}
+
+.about-details::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+
+  background:
+    radial-gradient(
+      ellipse 35% 50% at 75% 45%,
+      rgba(49, 63, 43, 0.3),
+      transparent 75%
+    ),
+    radial-gradient(
+      ellipse 25% 40% at 30% 60%,
+      rgba(31, 44, 32, 0.3),
+      transparent 75%
+    );
+
+  filter: blur(35px);
+}
+
+.about-details-content {
+  position: relative;
+  z-index: 2;
+  max-width: 750px;
+}
+
+.about-details-content .section-label {
+  display: inline-block;
+  margin-bottom: 30px;
+
+  color: #d6b477;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 8px;
+  text-transform: uppercase;
+}
+
+.about-details-content h2 {
+  color: #eee9df;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(55px, 6vw, 90px);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: 2px;
+}
+
+.about-details-content h2 span {
+  color: #d8ad69;
+  font-style: italic;
+}
+
+.about-details-content p {
+  max-width: 650px;
+  margin-top: 35px;
+
+  color: #d5d0c5;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 23px;
+  line-height: 1.7;
+  font-weight: 400;
+}
+
+.about-details::after {
+  content: "94";
+  position: absolute;
+  right: 8%;
+  bottom: -100px;
+
+  color: rgba(214, 173, 112, 0.045);
+  font-family: "Bodoni Moda", serif;
+  font-size: 420px;
+  line-height: 1;
+  pointer-events: none;
+}
+
+@media (max-width: 768px) {
+  .about-details {
+    min-height: 550px;
+    padding: 100px 7%;
+  }
+
+  .about-details-content h2 {
+    font-size: 52px;
+  }
+
+  .about-details-content p {
+    font-size: 20px;
+  }
+
+  .about-details::after {
+    right: 0;
+    font-size: 250px;
+  }
+}
+
+
+/* ===== 94 EQUESTRIAN - TRAINING SECTION ===== */
+
+.training-section {
+  position: relative;
+  min-height: 700px;
+  padding: 140px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  isolation: isolate;
+
+  background:
+    radial-gradient(
+      ellipse at 50% 45%,
+      rgba(48, 62, 42, 0.38),
+      transparent 55%
+    ),
+    linear-gradient(
+      115deg,
+      #080d09 0%,
+      #101a11 50%,
+      #080d09 100%
+    );
+
+  border-top: 1px solid rgba(201, 166, 110, 0.35);
+}
+
+.training-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+
+  background:
+    radial-gradient(
+      ellipse 30% 45% at 15% 50%,
+      rgba(42, 55, 38, 0.35),
+      transparent 75%
+    ),
+    radial-gradient(
+      ellipse 30% 45% at 85% 50%,
+      rgba(42, 55, 38, 0.3),
+      transparent 75%
+    );
+
+  filter: blur(35px);
+}
+
+.training-heading {
+  position: relative;
+  z-index: 2;
+  max-width: 850px;
+  text-align: center;
+}
+
+.training-heading .section-label {
+  display: inline-block;
+  margin-bottom: 30px;
+
+  color: #d6b477;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 8px;
+  text-transform: uppercase;
+}
+
+.training-heading h2 {
+  color: #eee9df;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(55px, 7vw, 100px);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: 2px;
+}
+
+.training-heading h2 span {
+  color: #d8ad69;
+  font-style: italic;
+}
+
+.training-heading p {
+  max-width: 650px;
+  margin: 35px auto 0;
+
+  color: #d5d0c5;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 23px;
+  line-height: 1.7;
+  font-weight: 400;
+}
+
+.training-section::after {
+  content: "94 EQUESTRIAN";
+  position: absolute;
+  bottom: 35px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  color: rgba(214, 173, 112, 0.22);
+  font-family: "Bodoni Moda", serif;
+  font-size: 14px;
+  letter-spacing: 9px;
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  .training-section {
+    min-height: 580px;
+    padding: 100px 7%;
+  }
+
+  .training-heading h2 {
+    font-size: 52px;
+  }
+
+  .training-heading p {
+    font-size: 20px;
+  }
+
+  .training-heading .section-label {
+    font-size: 13px;
+    letter-spacing: 5px;
+  }
+}
+
+
+/* ===== 94 EQUESTRIAN - OUR HORSES ===== */
+
+.horses-section {
+  position: relative;
+  padding: 130px 7%;
+  overflow: hidden;
+  isolation: isolate;
+
+  background:
+    radial-gradient(
+      ellipse at 50% 20%,
+      rgba(43, 57, 39, 0.32),
+      transparent 55%
+    ),
+    linear-gradient(
+      115deg,
+      #080d09 0%,
+      #101a11 50%,
+      #080d09 100%
+    );
+
+  border-top: 1px solid rgba(201, 166, 110, 0.35);
+}
+
+.horses-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+
+  background:
+    radial-gradient(
+      ellipse 35% 45% at 10% 50%,
+      rgba(40, 53, 36, 0.32),
+      transparent 75%
+    ),
+    radial-gradient(
+      ellipse 35% 45% at 90% 60%,
+      rgba(40, 53, 36, 0.28),
+      transparent 75%
+    );
+
+  filter: blur(35px);
+}
+
+.horses-heading {
+  max-width: 800px;
+  margin: 0 auto 75px;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.horses-heading .section-label {
+  display: inline-block;
+  margin-bottom: 28px;
+
+  color: #d6b477;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 8px;
+}
+
+.horses-heading h2 {
+  color: #eee9df;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(60px, 7vw, 100px);
+  font-weight: 500;
+  line-height: 0.95;
+  letter-spacing: 3px;
+}
+
+.horses-heading h2 span {
+  color: #d8ad69;
+  font-style: italic;
+}
+
+.horses-heading p {
+  max-width: 650px;
+  margin: 30px auto 0;
+
+  color: #d5d0c5;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 22px;
+  line-height: 1.7;
+}
+
+.horses-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+  max-width: 1500px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.horse-card {
+  position: relative;
+  overflow: hidden;
+  background: #101710;
+  border: 1px solid rgba(201, 166, 110, 0.38);
+  transition: transform 0.45s ease, border-color 0.45s ease;
+}
+
+.horse-card:hover {
+  transform: translateY(-10px);
+  border-color: #d6b477;
+}
+
+.horse-image {
+  width: 100%;
+  height: 490px;
+  overflow: hidden;
+  position: relative;
+}
+
+.horse-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    to top,
+    rgba(4, 9, 5, 0.75),
+    transparent 45%
+  );
+
+  pointer-events: none;
+}
+
+.horse-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: brightness(0.83);
+  transition: transform 0.8s ease, filter 0.8s ease;
+}
+
+.horse-card:hover .horse-image img {
+  transform: scale(1.07);
+  filter: brightness(1);
+}
+
+.horse-info {
+  padding: 25px 24px 30px;
+  border-top: 1px solid rgba(201, 166, 110, 0.25);
+}
+
+.horse-info span {
+  color: #c9a66e;
+  font-family: "Montserrat", sans-serif;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.horse-info h3 {
+  margin-top: 12px;
+  color: #eee9df;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 30px;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 1000px) {
+  .horses-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .horses-section {
+    padding: 90px 7%;
+  }
+
+  .horses-gallery {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .horse-image {
+    height: 430px;
+  }
+
+  .horses-heading p {
+    font-size: 19px;
+  }
+}
+
+
+/* ============================= */
+/* CONTACT SECTION */
+/* ============================= */
+
+.contact-section {
+  position: relative;
+  padding: 140px 8% 150px;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 15% 50%, rgba(45, 65, 39, 0.22), transparent 45%),
+    radial-gradient(ellipse at 85% 20%, rgba(30, 48, 29, 0.3), transparent 40%),
+    linear-gradient(135deg, #101811, #080e0a 60%, #111a12);
+  border-top: 1px solid rgba(194, 160, 98, 0.25);
+}
+
+.contact-section::before {
+  content: "";
+  position: absolute;
+  width: 650px;
+  height: 650px;
+  top: 10%;
+  right: -300px;
+  background: radial-gradient(circle, rgba(72, 94, 55, 0.13), transparent 70%);
+  filter: blur(35px);
+  pointer-events: none;
+}
+
+.contact-heading {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 75px;
+}
+
+.contact-heading .section-label {
+  color: #c5a46b;
+  letter-spacing: 4px;
+  font-size: 11px;
+}
+
+.contact-heading h2 {
+  color: #eee9dd;
+  font-family: "Bodoni Moda", serif;
+  font-size: clamp(65px, 9vw, 110px);
+  font-weight: 400;
+  line-height: 0.9;
+  margin: 28px 0;
+}
+
+.contact-heading h2 span {
+  color: #c5a46b;
+  font-style: italic;
+}
+
+.contact-heading p {
+  color: rgba(235, 231, 217, 0.65);
+  font-family: "Montserrat", sans-serif;
+  font-size: 13px;
+  line-height: 2;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.contact-container {
+  position: relative;
+  z-index: 1;
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 55px 60px;
+  background: rgba(20, 29, 21, 0.72);
+  border: 1px solid rgba(194, 160, 98, 0.25);
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.25);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.form-group label {
+  color: #c5a46b;
+  font-family: "Montserrat", sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 2px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 17px 0;
+  color: #eee9dd;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(194, 160, 98, 0.35);
+  outline: none;
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+  transition: border-color 0.3s ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: rgba(235, 231, 217, 0.35);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-bottom-color: #c5a46b;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+
+.contact-button {
+  align-self: flex-start;
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  padding: 18px 28px;
+  color: #111810;
+  background: #c5a46b;
+  border: 1px solid #c5a46b;
+  font-family: "Montserrat", sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: all 0.35s ease;
+}
+
+.contact-button span {
+  font-size: 16px;
+}
+
+.contact-button:hover {
+  color: #c5a46b;
+  background: transparent;
+  box-shadow: 0 0 25px rgba(197, 164, 107, 0.12);
+}
+
+/* CONTACT MOBILE */
+
+@media (max-width: 650px) {
+  .contact-section {
+    padding: 100px 6%;
+  }
+
+  .contact-heading {
+    margin-bottom: 50px;
+  }
+
+  .contact-container {
+    padding: 35px 22px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .contact-button {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+/* MOBILE NAVBAR */
+@media (max-width: 768px) {
+  .navbar {
+    width: 100%;
+    padding: 15px 18px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .nav-logo span {
+    font-size: 27px;
+  }
+
+  .nav-logo small {
+    font-size: 8px;
+  }
+
+  .nav-contact {
+    font-size: 9px;
+    padding: 10px 12px;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px 18px;
+  }
+
+  .nav-links a {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+}
+
+@media (max-width: 380px) {
+  .navbar {
+    padding: 12px 10px;
+  }
+
+  .nav-links {
+    gap: 10px 13px;
+  }
+
+  .nav-links a {
+    font-size: 8px;
+  }
+
+  .nav-contact {
+    font-size: 8px;
+    padding: 9px;
+  }
+}
